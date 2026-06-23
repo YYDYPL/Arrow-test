@@ -1,0 +1,17 @@
+model:
+  provider: volcengine_ark
+  base_url: https://ark.cn-beijing.volces.com/api/v3
+  api_key: "bcd96ba0-274e-4697-b377-4cb3c2392850"
+  endpoint: "ep-20260319163922-hpf5w"
+  request_timeout_s: 60
+  max_retries: 2
+  temperature: 0.3
+  top_p: 0.9
+  max_tokens: 2048
+
+agent:
+  max_parallel_tasks: 2
+  max_images_per_turn: 8
+  langsmith:
+    enabled: false  # true 开启 LangSmith tracing，false 关闭
+    tags: ["production"]
